@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Metro Bundler",
+      "type": "shell",
+      "command": "npm run start",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "runOn": "folderOpen",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Android",
+      "type": "shell",
+      "command": "npm run android",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "runOn": "folderOpen",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Android on ZY22JHS7PK",
+      "type": "shell",
+      "command": "npx react-native run-android --device ZY22JHS7PK",
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "runOn": "folderOpen",
+      "problemMatcher": []
+    }
+  ]
+}
