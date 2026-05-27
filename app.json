@@ -1,4 +1,18 @@
 {
-  "name": "CycleDiary",
-  "displayName": "CycleDiary"
+  "expo": {
+    "name": "CycleDiary",
+    "slug": "cyclediary",
+    "scheme": "cyclediary",
+    "ios": {
+      "bundleIdentifier": "com.cyclediary"
+    },
+    "android": {
+      "package": "com.cyclediary"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "56c17806-2cc9-422d-b502-024a24c8b7dc"
+      }
+    }
+  }
 }
